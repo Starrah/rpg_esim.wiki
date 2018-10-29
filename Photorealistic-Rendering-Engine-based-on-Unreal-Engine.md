@@ -1,0 +1,26 @@
+Photorealistic rendering engine based on [Unreal Engine](https://www.unrealengine.com), using the [UnrealCV](https://github.com/unrealcv/unrealcv) project.
+
+## Preparation
+
+You need first to set up an UnrealCV plugin, or simply download one from the [Model Zoo](http://docs.unrealcv.org/en/latest/reference/model_zoo.html). We recommend to start first with the `RealisticRendering` model.
+
+Before running the simulator, you need to launch the UnrealCV server as follows:
+
+    cd <path_to_the_unrealcv_server_code>
+    ./LinuxNoEditor/playground.sh
+
+## Run
+
+Once an UnrealCV server is running, you can run the simulator as follows:
+
+    roslaunch esim_ros esim.launch config:=cfg/unrealcv.conf
+
+To visualize the output of the simulator, you can open `rviz` (from a new terminal) as follows:
+
+    roscd esim_visualization
+    rviz -d cfg/esim.rviz
+
+You can also open `rqt` for more visualizations, as follows:
+
+    roscd esim_visualization
+    rqt --perspective-file cfg/esim.perspective
