@@ -26,3 +26,5 @@ You can also open `rqt` for more visualizations, as follows:
 
     roscd esim_visualization
     rqt --perspective-file cfg/esim.perspective
+
+Note that this rendering engine is very slow: rendering a one minute trajectory may take multiple hours.
