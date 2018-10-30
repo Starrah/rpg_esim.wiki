@@ -3,8 +3,8 @@ Rendering engine that simulate camera rotation provided a panoramic map of the s
 ## Run
 First set the absolute paths in `panorama.conf`:
 
-roscd esim_ros
-gedit cfg/panorama.conf
+    roscd esim_ros
+    gedit cfg/panorama.conf
 
 Run the simulator as follows (do not forget to set the absolute paths in `panorama.conf`):
 
