@@ -1,6 +1,7 @@
 In this tutorial, we will show how to use ESIM to simulate events from a given video.
 
 [[https://github.com/uzh-rpg/rpg_esim/blob/master/event_camera_simulator/img/example_video_to_events.gif|alt=Example conversion from video to events]]
+
 Left: simulated APS frames (including motion blur)
 Right: simulated events with ESIM.
 
