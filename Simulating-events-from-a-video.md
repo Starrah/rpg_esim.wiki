@@ -87,4 +87,7 @@ rosrun dvs_renderer dvs_renderer events:=/cam0/events
 ```
 
 Then, you can play the saved rosbag: `rosbag play /tmp/out.bag`.
-Finally, you can visualize the simulated events by opening `rqt_image_view` (in another terminal): `rqt_image_view /dvs_rendering`.
+You can now visualize the simulated events by opening `rqt_image_view` (in another terminal): `rqt_image_view /dvs_rendering`.
+
+Note: you can also visualize the simulated APS frames (including motion blur) by selecting the tab `/cam0/image_corrupted` from the list at the top of `rqt_image_view`.
+
