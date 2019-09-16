@@ -2,7 +2,9 @@
 
 [Installation instructions](https://github.com/uzh-rpg/rpg_esim/wiki/Installation)
 
-# [Simulating events from a video](https://github.com/uzh-rpg/rpg_esim/wiki/Simulating-events-from-a-video)
+## Tutorials
+
+- [Simulating events from a video](https://github.com/uzh-rpg/rpg_esim/wiki/Simulating-events-from-a-video)
 
 # Available Rendering Engines
 
