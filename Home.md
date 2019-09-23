@@ -6,6 +6,10 @@
 
 - [Simulating events from a video](https://github.com/uzh-rpg/rpg_esim/wiki/Simulating-events-from-a-video)
 
+### Advanced
+
+- [Writing your own publisher](https://github.com/uzh-rpg/rpg_esim/wiki/Writing-your-own-publisher)
+
 # Available Rendering Engines
 
 Below is a table summarizing the different rendering engines available to date, with their respective properties.
