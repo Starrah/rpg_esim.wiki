@@ -31,7 +31,6 @@ public:
 
 private:
   size_t num_cameras_;
-  std::vector<cv::Size> sensor_sizes_;
   std::ofstream events_text_file_;
 };
 
