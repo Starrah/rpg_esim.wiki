@@ -30,7 +30,6 @@ public:
 
 
 private:
-  size_t num_cameras_;
   std::ofstream events_text_file_;
 };
 
