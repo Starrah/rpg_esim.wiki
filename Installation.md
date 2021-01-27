@@ -28,6 +28,7 @@ Clone this repository and run `vcstools`:
 Install `pcl_ros`:
 
     sudo apt-get install ros-kinetic-pcl-ros
+    sudo apt-get install libproj-dev
 
 Install `glfw`:
 
