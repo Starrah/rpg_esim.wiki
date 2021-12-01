@@ -1,6 +1,6 @@
 # Getting Started
 
-[Installation instructions](https://github.com/uzh-rpg/rpg_esim/wiki/Installation)
+[Installation instructions for ROS Noetic (Ubuntu 20.04)](https://github.com/Starrah/rpg_esim/wiki/Installation-for-ROS-Noetic-(Ubuntu-20.04))
 
 ## Tutorials
 
